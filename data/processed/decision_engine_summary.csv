@@ -1,0 +1,5 @@
+risk_tier,recommended_action,customers,actual_default_rate,pct_of_portfolio
+Low,No action,8950,2.68,29.83
+Medium,Monitor,11864,13.8,39.55
+High,Manual review,5325,36.69,17.75
+Critical,Collections / no credit increase,3861,72.65,12.87

@@ -1,0 +1,5 @@
+risk_tier,customers,actual_default_rate,actual_default_rate_pct
+Low,1704,0.0716,7.16
+Medium,2468,0.1556,15.56
+High,1092,0.3416,34.16
+Critical,736,0.6087,60.87
